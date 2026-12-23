@@ -1,0 +1,5 @@
+{
+  "name": "AgriVision AI",
+  "description": "An AI-powered platform for modern agriculture that detects plant diseases from uploaded images and suggests appropriate treatments, enhancing crop health monitoring and improving agricultural productivity.",
+  "requestFramePermissions": []
+}
